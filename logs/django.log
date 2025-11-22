@@ -1535,3 +1535,5 @@ INFO 2025-11-22 13:58:39,302 basehttp 12964 23140 "GET /admin/jsi18n/ HTTP/1.1" 
 INFO 2025-11-22 13:58:39,311 basehttp 12964 14600 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
 INFO 2025-11-22 13:58:39,383 basehttp 12964 14600 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
 INFO 2025-11-22 14:01:41,500 autoreload 26696 19948 Watching for file changes with StatReloader
+INFO 2025-11-22 14:05:17,249 basehttp 12964 10308 "GET /api/reports/search_advanced/?page=1&page_size=20&search=&status=&priority=&dateFrom=&dateTo=&injurySeverity= HTTP/1.1" 200 3447
+INFO 2025-11-22 14:05:19,752 basehttp 12964 27064 "GET /api/statistics/dashboard/?days=30 HTTP/1.1" 200 535
